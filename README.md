@@ -2,7 +2,7 @@
 
 The platform reads local Zeek connection logs and presents an hourly queue for a security analyst. Import a capture, open a case, inspect the score and save a review decision. Training, inference, storage and dashboard hosting run on the same computer. The project uses Python, scikit-learn, SQLite and Streamlit without paid services.
 
-[Open the public read-only case review](https://abi-ai-soc.waxypassionflower6.chatgpt.site/)
+[Open the public read-only case review](https://abishekchand609.github.io/ai-soc-platform/)
 
 ## Reproduce the recorded-data evaluation
 

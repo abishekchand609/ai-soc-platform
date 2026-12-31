@@ -2,7 +2,7 @@
 
 The platform reads local Zeek connection logs and presents an hourly queue for a security analyst. Import a capture, open a case, inspect the score and save a review decision. Training, inference, storage and dashboard hosting run on the same computer. The project uses Python, scikit-learn, SQLite and Streamlit without paid services.
 
-[Open the public read-only case review](https://soc-case-review-network-threats.waxypassionflower6.chatgpt.site/)
+[Open the public read-only case review](https://abi-ai-soc.waxypassionflower6.chatgpt.site/)
 
 ## Reproduce the recorded-data evaluation
 

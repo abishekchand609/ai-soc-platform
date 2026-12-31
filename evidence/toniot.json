@@ -1,0 +1,54 @@
+{
+  "dataset": "TON_IoT network benchmark CSV",
+  "model_id": "2e291e7db7337f2a64f91479ec4017fed0f57f66533c497c3938b32555dd4cb1",
+  "inputs": {
+    "sha256": "26ddc513552de36de6428b2e578efaed2b57504c716dfba847cc0109a64e1974",
+    "revision": "ed5bc29125a5d057be27b8b251ec3170adaa9cf4",
+    "benign": 50000,
+    "malicious": 161043,
+    "rejected": 0,
+    "rejection_reasons": {}
+  },
+  "flow_metrics": {
+    "model": {
+      "tp": 65975,
+      "fp": 30321,
+      "fn": 95068,
+      "tn": 19679,
+      "accuracy": 0.4058604170714025,
+      "precision": 0.6851271080834095,
+      "recall": 0.40967319287395293,
+      "f1": 0.5127477762795379,
+      "false_positive_rate": 0.60642,
+      "benign_alerts_per_1000": 606.42
+    },
+    "rules": {
+      "tp": 65458,
+      "fp": 31331,
+      "fn": 95585,
+      "tn": 18669,
+      "accuracy": 0.3986249247783627,
+      "precision": 0.6762958600667431,
+      "recall": 0.4064628701651112,
+      "f1": 0.5077569890471315,
+      "false_positive_rate": 0.62662,
+      "benign_alerts_per_1000": 626.62
+    },
+    "combined": {
+      "tp": 66186,
+      "fp": 31788,
+      "fn": 94857,
+      "tn": 18212,
+      "accuracy": 0.399909023279616,
+      "precision": 0.6755465735807459,
+      "recall": 0.4109834019485479,
+      "f1": 0.5110552589212292,
+      "false_positive_rate": 0.63576,
+      "benign_alerts_per_1000": 635.76
+    },
+    "model_average_precision": 0.7512921594273635
+  },
+  "ranking": {
+    "status": "unavailable. The supplied network CSV has no timestamps."
+  }
+}

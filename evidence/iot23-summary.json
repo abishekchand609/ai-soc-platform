@@ -1,0 +1,224 @@
+{
+  "model_id": "2e291e7db7337f2a64f91479ec4017fed0f57f66533c497c3938b32555dd4cb1",
+  "unlabelled_flows": 0,
+  "flow_metrics": {
+    "model": {
+      "tp": 76405,
+      "fp": 2415,
+      "fn": 96384,
+      "tn": 4174,
+      "accuracy": 0.4492133929467382,
+      "precision": 0.9693605683836589,
+      "recall": 0.4421867132745719,
+      "f1": 0.6073312162919451,
+      "false_positive_rate": 0.36651995750493244,
+      "benign_alerts_per_1000": 366.51995750493245
+    },
+    "rules": {
+      "tp": 150919,
+      "fp": 3474,
+      "fn": 21870,
+      "tn": 3115,
+      "accuracy": 0.8587117706742187,
+      "precision": 0.9774989798760306,
+      "recall": 0.8734294428464775,
+      "f1": 0.9225385259580294,
+      "false_positive_rate": 0.5272423736530581,
+      "benign_alerts_per_1000": 527.2423736530582
+    },
+    "combined": {
+      "tp": 152015,
+      "fp": 3490,
+      "fn": 20774,
+      "tn": 3099,
+      "accuracy": 0.8647325759011696,
+      "precision": 0.9775569917366002,
+      "recall": 0.8797724392177743,
+      "f1": 0.9260906382693561,
+      "false_positive_rate": 0.5296706632265897,
+      "benign_alerts_per_1000": 529.6706632265898
+    },
+    "model_average_precision": 0.9382663705820521
+  },
+  "ranking": {
+    "eligible_hours_at_10": 60,
+    "competitive_hours_at_10": 59,
+    "mean_precision_at_10": {
+      "rule": 0.8066666666666666,
+      "model": 0.815,
+      "combined": 0.815
+    },
+    "competitive_mean_precision_at_10": {
+      "rule": 0.8169491525423729,
+      "model": 0.8254237288135594,
+      "combined": 0.8254237288135594
+    },
+    "smaller_queue_mean_precision": {
+      "rule": 0.7166666666666667,
+      "model": 0.7166666666666667,
+      "combined": 0.7166666666666667
+    },
+    "mean_precision_at_5": {
+      "rule": 0.7935483870967742,
+      "model": 0.8193548387096774,
+      "combined": 0.8193548387096774
+    },
+    "combined_minus_rule_at_10": 0.008333333333333304
+  },
+  "inputs": [
+    {
+      "capture": "CTU-IoT-Malware-Capture-3-1",
+      "file": "CTU-IoT-Malware-Capture-3-1.log",
+      "sha256": "9851009bbca03e15089fa1a356dd4b5eee4a98161a51703626058a0b507f50d0",
+      "benign": 4536,
+      "malicious": 151567,
+      "unlabelled": 0,
+      "rejected": 0,
+      "duplicates": 0
+    },
+    {
+      "capture": "CTU-IoT-Malware-Capture-34-1",
+      "file": "CTU-IoT-Malware-Capture-34-1.log",
+      "sha256": "d69e49b2aae8c1bd33286936531658202dec47d989f0439bad3f8be180467a6e",
+      "benign": 1923,
+      "malicious": 21222,
+      "unlabelled": 0,
+      "rejected": 0,
+      "duplicates": 0
+    },
+    {
+      "capture": "CTU-Honeypot-Capture-7-1",
+      "file": "CTU-Honeypot-Capture-7-1.log",
+      "sha256": "fb37fb38393c48b064d3afd373b075ffe31063d4924a2df1c5d13fc490b830cc",
+      "benign": 130,
+      "malicious": 0,
+      "unlabelled": 0,
+      "rejected": 0,
+      "duplicates": 0
+    }
+  ],
+  "per_capture": {
+    "CTU-Honeypot-Capture-7-1": {
+      "occupied_hours": 2,
+      "eligible_hours_at_10": 2,
+      "competitive_hours_at_10": 2,
+      "missed_at_10_over_all_hours": {
+        "rule": 0,
+        "model": 0,
+        "combined": 0
+      },
+      "mean_precision_at_10": {
+        "rule": 0.0,
+        "model": 0.0,
+        "combined": 0.0
+      }
+    },
+    "CTU-IoT-Malware-Capture-3-1": {
+      "occupied_hours": 38,
+      "eligible_hours_at_10": 35,
+      "competitive_hours_at_10": 35,
+      "missed_at_10_over_all_hours": {
+        "rule": 71,
+        "model": 71,
+        "combined": 71
+      },
+      "mean_precision_at_10": {
+        "rule": 1.0,
+        "model": 1.0,
+        "combined": 1.0
+      }
+    },
+    "CTU-IoT-Malware-Capture-34-1": {
+      "occupied_hours": 25,
+      "eligible_hours_at_10": 23,
+      "competitive_hours_at_10": 22,
+      "missed_at_10_over_all_hours": {
+        "rule": 26,
+        "model": 21,
+        "combined": 21
+      },
+      "mean_precision_at_10": {
+        "rule": 0.5826086956521739,
+        "model": 0.6043478260869566,
+        "combined": 0.6043478260869566
+      }
+    }
+  },
+  "asset_sensitivity": {
+    "eligible_hours_at_10": 60,
+    "competitive_hours_at_10": 59,
+    "mean_precision_at_10": {
+      "rule": 0.8066666666666666,
+      "model": 0.815,
+      "combined": 0.8049999999999999
+    },
+    "competitive_mean_precision_at_10": {
+      "rule": 0.8169491525423729,
+      "model": 0.8254237288135594,
+      "combined": 0.8152542372881356
+    },
+    "smaller_queue_mean_precision": {
+      "rule": 0.7166666666666667,
+      "model": 0.7166666666666667,
+      "combined": 0.7166666666666667
+    },
+    "mean_precision_at_5": {
+      "rule": 0.7935483870967742,
+      "model": 0.8193548387096774,
+      "combined": 0.8032258064516129
+    },
+    "combined_minus_rule_at_10": -0.0016666666666667052,
+    "per_capture": {
+      "CTU-Honeypot-Capture-7-1": {
+        "occupied_hours": 2,
+        "eligible_hours_at_10": 2,
+        "competitive_hours_at_10": 2,
+        "missed_at_10_over_all_hours": {
+          "rule": 0,
+          "model": 0,
+          "combined": 0
+        },
+        "mean_precision_at_10": {
+          "rule": 0.0,
+          "model": 0.0,
+          "combined": 0.0
+        }
+      },
+      "CTU-IoT-Malware-Capture-3-1": {
+        "occupied_hours": 38,
+        "eligible_hours_at_10": 35,
+        "competitive_hours_at_10": 35,
+        "missed_at_10_over_all_hours": {
+          "rule": 71,
+          "model": 71,
+          "combined": 71
+        },
+        "mean_precision_at_10": {
+          "rule": 1.0,
+          "model": 1.0,
+          "combined": 1.0
+        }
+      },
+      "CTU-IoT-Malware-Capture-34-1": {
+        "occupied_hours": 25,
+        "eligible_hours_at_10": 23,
+        "competitive_hours_at_10": 22,
+        "missed_at_10_over_all_hours": {
+          "rule": 26,
+          "model": 21,
+          "combined": 27
+        },
+        "mean_precision_at_10": {
+          "rule": 0.5826086956521739,
+          "model": 0.6043478260869566,
+          "combined": 0.5782608695652174
+        }
+      }
+    },
+    "tier_counts": {
+      "0.0": 21623,
+      "1.0": 21292,
+      "0.5": 21336
+    }
+  }
+}

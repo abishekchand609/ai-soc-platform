@@ -1,0 +1,136 @@
+{
+  "schema": 1,
+  "features": [
+    "log duration",
+    "log packets sent",
+    "log packets received",
+    "duration missing",
+    "sent missing",
+    "received missing",
+    "unanswered",
+    "rejected"
+  ],
+  "median": [
+    0.011492,
+    1.0,
+    1.0
+  ],
+  "mean": [
+    0.35137448695053997,
+    0.9265032831761416,
+    0.5714131348467691,
+    0.26721181746241096,
+    0.0,
+    0.0,
+    0.3865294996922536,
+    8.792754770069463e-05
+  ],
+  "scale": [
+    0.7301202780919956,
+    0.5125977731446774,
+    0.6238727291468459,
+    0.44250385543048654,
+    1.0,
+    1.0,
+    0.4869542540731071,
+    0.009376556747924368
+  ],
+  "weights": [
+    -1.8797900123565288,
+    1.8074193310098665,
+    0.9997142003072703,
+    -1.0170912554951634,
+    0.0,
+    0.0,
+    4.728913367207131,
+    0.21112552626543662
+  ],
+  "intercept": -8.782664491661906,
+  "threshold": 0.013748395575097203,
+  "c": 10.0,
+  "sklearn": "1.6.1",
+  "validation": {
+    "fpr": 0.03319171534784918,
+    "recall": 0.25121241513094084,
+    "precision": 0.9431042330450614,
+    "within_5_percent_fpr": true
+  },
+  "inputs": {
+    "train": [
+      {
+        "capture": "CTU-IoT-Malware-Capture-20-1",
+        "file": "CTU-IoT-Malware-Capture-20-1.log",
+        "sha256": "ef48ad72f65efd13d517223e61e4d877ba53a082ddb8159324b18d3f310d0711",
+        "benign": 3193,
+        "malicious": 16,
+        "unlabelled": 0,
+        "rejected": 0,
+        "duplicates": 0
+      },
+      {
+        "capture": "CTU-IoT-Malware-Capture-21-1",
+        "file": "CTU-IoT-Malware-Capture-21-1.log",
+        "sha256": "b63db259aead078f50fc150aa97ace4d1f69576e1245334962759d978ce437eb",
+        "benign": 3272,
+        "malicious": 14,
+        "unlabelled": 0,
+        "rejected": 0,
+        "duplicates": 0
+      },
+      {
+        "capture": "CTU-IoT-Malware-Capture-42-1",
+        "file": "CTU-IoT-Malware-Capture-42-1.log",
+        "sha256": "269fa1b22d9a37e159cf41b81a213a0032d21306f5d39b4c20cb0d211b04e8aa",
+        "benign": 4420,
+        "malicious": 6,
+        "unlabelled": 0,
+        "rejected": 0,
+        "duplicates": 0
+      },
+      {
+        "capture": "CTU-Honeypot-Capture-4-1",
+        "file": "CTU-Honeypot-Capture-4-1.log",
+        "sha256": "aebe40ea0e03b120265a5c7bc140dd9b0d3fe2fce65559e84776b7dd5360e71e",
+        "benign": 452,
+        "malicious": 0,
+        "unlabelled": 0,
+        "rejected": 0,
+        "duplicates": 0
+      }
+    ],
+    "validation": [
+      {
+        "capture": "CTU-IoT-Malware-Capture-44-1",
+        "file": "CTU-IoT-Malware-Capture-44-1.log",
+        "sha256": "12cd99bcda78140dd5f31cf3d786642f150e42e0ebc3599190f35314e406f71f",
+        "benign": 211,
+        "malicious": 26,
+        "unlabelled": 0,
+        "rejected": 0,
+        "duplicates": 0
+      },
+      {
+        "capture": "CTU-IoT-Malware-Capture-8-1",
+        "file": "CTU-IoT-Malware-Capture-8-1.log",
+        "sha256": "4877ca8f0f01902fbd18d28b7d06cb3d0be082355b7f2c8862c9deef1782eb8a",
+        "benign": 2181,
+        "malicious": 8222,
+        "unlabelled": 0,
+        "rejected": 0,
+        "duplicates": 0
+      },
+      {
+        "capture": "CTU-Honeypot-Capture-5-1",
+        "file": "CTU-Honeypot-Capture-5-1.log",
+        "sha256": "f36db06e7d6ba7364e932a5b003f75835e004b320d70019e8a2f0ba8685d9262",
+        "benign": 1374,
+        "malicious": 0,
+        "unlabelled": 0,
+        "rejected": 0,
+        "duplicates": 0
+      }
+    ],
+    "flow_fingerprints_sha256": "f689a2f9b3133f550f739a552384f819d7aa39955d1af49a22edd3e4ff609d7d"
+  },
+  "id": "2e291e7db7337f2a64f91479ec4017fed0f57f66533c497c3938b32555dd4cb1"
+}

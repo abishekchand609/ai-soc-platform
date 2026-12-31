@@ -1,0 +1,46 @@
+{
+  "partitions": {
+    "train": [
+      "CTU-IoT-Malware-Capture-20-1",
+      "CTU-IoT-Malware-Capture-21-1",
+      "CTU-IoT-Malware-Capture-42-1",
+      "CTU-Honeypot-Capture-4-1"
+    ],
+    "validation": [
+      "CTU-IoT-Malware-Capture-44-1",
+      "CTU-IoT-Malware-Capture-8-1",
+      "CTU-Honeypot-Capture-5-1"
+    ],
+    "holdout": [
+      "CTU-IoT-Malware-Capture-3-1",
+      "CTU-IoT-Malware-Capture-34-1",
+      "CTU-Honeypot-Capture-7-1"
+    ]
+  },
+  "review_budgets": [
+    5,
+    10
+  ],
+  "risk_points": {
+    "model": 80,
+    "asset": 20
+  },
+  "asset_sensitivity_seed": "soc-research-sensitivity-2026-v1",
+  "ton_iot_revision": "ed5bc29125a5d057be27b8b251ec3170adaa9cf4",
+  "code_sha256": {
+    "study.py": "b76cef2c088ad6e8c1a3bb5de034bb005acb2c22f4597a262568b1f9c5f99a09",
+    "ton_iot.py": "c0c4bd01a47b440f9e565a840be4cf40ad6d157e3a855fbcd029f40aecd9f67e",
+    "flows.py": "4e22bb5e32bae21d6deffa465e91cfa1ca089c82458534751851443deafc0832",
+    "detector.py": "e1ea121940a91edb654484d4096735f70369dfd9aa4b84704a4e343f2454da99",
+    "cases.py": "93f351f0b8508d73ce0935230fbb287bd79ee79abb3b6cb08109b19de929652e",
+    "evaluation.py": "9c71d3abbb4381561e4e271a3f1e65e33a08d0059f6ed57e1199e99c8462896f",
+    "lab.py": "cfd39d4e38131cd1cd12f4cc9341bff38f3064b17e0131d71427c8f99a3cdf09",
+    "requirements.txt": "51c347507f69b2f424a5ed448c5cc43e17c4a60bc9f7becfbd0c410a531484a7"
+  },
+  "runtime": {
+    "python": "3.12.10",
+    "numpy": "2.2.6",
+    "scipy": "1.15.3"
+  },
+  "model_id": "2e291e7db7337f2a64f91479ec4017fed0f57f66533c497c3938b32555dd4cb1"
+}
